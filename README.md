@@ -58,6 +58,12 @@ Le script compile avec :
 - Libs : `wbemuuid.lib`, `tbs.lib`, `advapi32.lib`, `ole32.lib`, `oleaut32.lib`, `comctl32.lib`
 
 
+# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
+
+# 🚀 Sur une VM Hyper-V
+
+# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
+
 ## 🚀 Utilisation
 
 ### Lancement
@@ -121,12 +127,6 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | **Aucun chiffrement** | Disques non protégés | Activer BitLocker (critique) |
 
 
-# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
-
-# 🚀 Sur une VM Hyper-V
-
-# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
-
 ## Environnement LAB-CONTROLLED
 
 **AVERTISSEMENT** : Cet outil est destiné **uniquement** aux environnements de test, développement et audit interne.
@@ -185,6 +185,10 @@ Format :
 ```
 
 
+# 🚀 Vérifier support matériel
+
+# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
+
 ## Limitations techniques
 
 1. **PCR Baseline** : La fonctionnalité de comparaison est un placeholder. L'implémentation complète nécessite l'extraction des 24 PCRs via `Tbsi_Get_TCG_Log()` et un parser de TCG Event Log.
@@ -197,10 +201,6 @@ Format :
 
 5. **Permissions** : L'accès TBS et WMI nécessite des privilèges administrateur. L'outil échouera sans élévation.
 
-
-# 🚀 Vérifier support matériel
-
-# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
 
 ## 🔧 Dépannage
 
@@ -304,6 +304,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Sécurité matérielle et conformité Windows*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
