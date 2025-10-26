@@ -29,6 +29,12 @@ SecureBootTPMAuditor est un outil d'audit complet de la sécurité matérielle e
 - **Logging détaillé** : Traçabilité complète dans %TEMP%
 
 
+# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
+
+# 🚀 Sur une VM Hyper-V
+
+# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
+
 ## 📌 Prérequis
 
 - **OS** : Windows 10 1607+ ou Windows Server 2016+
@@ -39,12 +45,6 @@ SecureBootTPMAuditor est un outil d'audit complet de la sécurité matérielle e
   - CPU avec support virtualisation (pour VBS/HVCI)
 - **Compilateur** : Visual Studio 2019/2022 avec SDK Windows 10+
 
-
-# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
-
-# 🚀 Sur une VM Hyper-V
-
-# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
 
 ## Compilation
 
@@ -127,6 +127,10 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | **Aucun chiffrement** | Disques non protégés | Activer BitLocker (critique) |
 
 
+# 🚀 Vérifier support matériel
+
+# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
+
 ## Environnement LAB-CONTROLLED
 
 **AVERTISSEMENT** : Cet outil est destiné **uniquement** aux environnements de test, développement et audit interne.
@@ -163,10 +167,6 @@ Système > Device Guard >
 Activer la sécurité basée sur la virtualisation
 ```
 
-
-# 🚀 Vérifier support matériel
-
-# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
 
 ## Fichiers de log
 
@@ -304,6 +304,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Sécurité matérielle et conformité Windows*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
