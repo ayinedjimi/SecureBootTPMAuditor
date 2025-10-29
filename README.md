@@ -4,6 +4,12 @@
 **Développé par**: Ayi NEDJIMI Consultants
 **Version**: 1.0
 
+# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
+
+# 🚀 Sur une VM Hyper-V
+
+# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
+
 ## 📋 Description
 
 SecureBootTPMAuditor est un outil d'audit complet de la sécurité matérielle et firmware sous Windows. Il vérifie l'état de Secure Boot (UEFI), la présence et version du TPM (Trusted Platform Module), les registres PCR, les fonctionnalités VBS/HVCI (Device Guard), et l'état de chiffrement BitLocker.
@@ -28,12 +34,6 @@ SecureBootTPMAuditor est un outil d'audit complet de la sécurité matérielle e
 - **Export CSV** : Rapport d'audit complet avec encodage UTF-8
 - **Logging détaillé** : Traçabilité complète dans %TEMP%
 
-
-# 🚀 Créer une VM avec vTPM (nécessite Windows Server 2016+ ou Windows 10 1607+)
-
-# 🚀 Sur une VM Hyper-V
-
-# 🚀 Sur système physique: accéder au BIOS/UEFI et activer Secure Boot
 
 ## 📌 Prérequis
 
@@ -63,6 +63,10 @@ Le script compile avec :
 - `/D _WIN32_DCOM` : Support COM/WMI
 - Libs : `wbemuuid.lib`, `tbs.lib`, `advapi32.lib`, `ole32.lib`, `oleaut32.lib`, `comctl32.lib`
 
+
+# 🚀 Vérifier support matériel
+
+# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
 
 ## 🚀 Utilisation
 
@@ -126,10 +130,6 @@ L'interface affiche une ListView avec les colonnes suivantes :
 | **Partiellement chiffré** | Protection incomplète | Chiffrer volumes restants |
 | **Aucun chiffrement** | Disques non protégés | Activer BitLocker (critique) |
 
-
-# 🚀 Vérifier support matériel
-
-# 🚀 Activer dans BIOS: Intel VT-x/VT-d ou AMD-V/AMD-Vi
 
 ## Environnement LAB-CONTROLLED
 
@@ -304,6 +304,14 @@ Outil distribué à des fins éducatives et de recherche. Usage commercial soumi
 **Développé avec expertise par Ayi NEDJIMI Consultants**
 *Sécurité matérielle et conformité Windows*
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
